@@ -1,0 +1,1 @@
+This repo will attempt to hold every dictionary used by the game [Cursed Words](https://store.steampowered.com/app/3856460/Cursed_Words_The_Word_Game_That_Isnt/) both in complete by language format, as well as each individual list, however there may be repeats included.
